@@ -1,18 +1,20 @@
 {
- "ver": "3.5",
- "file": "InAnhPrinterter-3.5.exe",
- "size": 5804544,
- "sha256": "dce3cdb6808a51e70ad7d3ccaaf495d664503be1d3538d70e499af87adaeead9",
+ "ver": "3.6",
+ "file": "InAnhPrinterter-3.6.exe",
+ "size": 5811712,
+ "sha256": "b0ec79bade1080e8a35dc742066fcb9a32f825bde85ee4565a0ae530bfa3e03a",
  "ghi": [
-  "Bản đầu tiên cập nhật qua nút này",
-  "Đổi ngôn ngữ Việt - Anh, tên frame giữ nguyên",
-  "Bấm đúp vào ảnh để phóng to và xem file nằm ở đâu",
-  "Bấm vào tổng số ảnh để xem ảnh lấy từ thư mục nào"
+  "Thanh cửa sổ màu đỏ theo phần mềm",
+  "Tắt phần mềm thì hỏi có chắc chắn muốn thoát không",
+  "Xóa hết: đưa số ảnh đã chọn về 0, hình vẫn còn trên lưới",
+  "Bấm vào chỗ trống để bỏ chọn ảnh",
+  "Di chuột vào cây thư mục hiện màu đỏ"
  ],
  "ghi_en": [
-  "First version delivered through this button",
-  "Vietnamese - English switch, frame names stay as they are",
-  "Double-click a photo to enlarge it and see where the file is",
-  "Click the photo total to see which folders photos came from"
+  "Window title bar now matches the program's red",
+  "Asks before closing the program",
+  "Clear all sets the selection to 0, photos stay on screen",
+  "Click an empty spot to deselect photos",
+  "Folder tree highlights in red on hover"
  ]
 }
