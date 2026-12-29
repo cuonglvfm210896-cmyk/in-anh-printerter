@@ -1,0 +1,18 @@
+{
+ "ver": "3.5",
+ "file": "InAnhPrinterter-3.5.exe",
+ "size": 5804544,
+ "sha256": "dce3cdb6808a51e70ad7d3ccaaf495d664503be1d3538d70e499af87adaeead9",
+ "ghi": [
+  "Bản đầu tiên cập nhật qua nút này",
+  "Đổi ngôn ngữ Việt - Anh, tên frame giữ nguyên",
+  "Bấm đúp vào ảnh để phóng to và xem file nằm ở đâu",
+  "Bấm vào tổng số ảnh để xem ảnh lấy từ thư mục nào"
+ ],
+ "ghi_en": [
+  "First version delivered through this button",
+  "Vietnamese - English switch, frame names stay as they are",
+  "Double-click a photo to enlarge it and see where the file is",
+  "Click the photo total to see which folders photos came from"
+ ]
+}
