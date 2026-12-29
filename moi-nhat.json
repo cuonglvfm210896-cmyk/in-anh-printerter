@@ -1,14 +1,20 @@
 {
- "ver": "3.9",
- "file": "InAnhPrinterter-3.9.exe",
- "size": 5860352,
- "sha256": "7ce9c18dc7724d83e67714e2627377967b84afe06d2843837af6ab3ade7123da",
+ "ver": "4.0",
+ "file": "InAnhPrinterter-4.0.exe",
+ "size": 5892096,
+ "sha256": "629c01ced3767f8aed7ec78471238377a2fbbc702ac8b6f28934102ff7e94149",
  "ghi": [
-  "Nút chọn mặt sau nhỏ lại, nằm giữa hình để khỏi bấm nhầm",
-  "Khung 32: tờ nào đủ 5 mặt trước thì chọn được mặt sau riêng cho tờ đó"
+  "Gõ số tờ để nhảy thẳng tới tờ cần kiểm tra, ở trang Dàn ảnh, In và Xem trước",
+  "Nút Hướng dẫn cạnh logo: từng bước làm, bấm Chỉ chỗ để soi đúng nút trên màn hình",
+  "Nút Reset: đưa giao diện về như mới mở, khung và cài đặt máy in giữ nguyên",
+  "Đoạn mở đầu 3 giây, bấm chuột để bỏ qua",
+  "Sau khi cập nhật, phần mềm hiện một lần những gì đã thay đổi"
  ],
  "ghi_en": [
-  "Smaller back button in the middle of the photo, to avoid wrong clicks",
-  "Frame 32: any sheet with 5 fronts can get its own back"
+  "Type a sheet number to jump straight to it, on Layout, Print and Preview",
+  "Guide button next to the logo: step by step, with Show me to point at the right button",
+  "Reset button: returns the program to how it opened, frames and printer settings are kept",
+  "3-second opening animation, click to skip",
+  "After an update, the program shows once what has changed"
  ]
 }
