@@ -1,20 +1,18 @@
 {
- "ver": "3.6",
- "file": "InAnhPrinterter-3.6.exe",
- "size": 5811712,
- "sha256": "b0ec79bade1080e8a35dc742066fcb9a32f825bde85ee4565a0ae530bfa3e03a",
+ "ver": "3.7",
+ "file": "InAnhPrinterter-3.7.exe",
+ "size": 5848064,
+ "sha256": "9f7f1c135b7ccf84b5f29e192450876f5c1fb0f7b849e0d63e8d0b12eb9043b7",
  "ghi": [
-  "Thanh cửa sổ màu đỏ theo phần mềm",
-  "Tắt phần mềm thì hỏi có chắc chắn muốn thoát không",
-  "Xóa hết: đưa số ảnh đã chọn về 0, hình vẫn còn trên lưới",
-  "Bấm vào chỗ trống để bỏ chọn ảnh",
-  "Di chuột vào cây thư mục hiện màu đỏ"
+  "Khung 30, 31, 32 cho card dày: chung mặt sau, sau trắng, nhiều mặt sau. Khung 31 cũ trở đi lùi 2 số",
+  "Rê chuột vào ảnh để chọn mặt sau",
+  "Giữ Shift bấm ảnh đầu rồi ảnh cuối để chọn cả dãy",
+  "Chuột phải vào thư mục: mở trong Windows, chuyển vào ĐÃ IN + ngày"
  ],
  "ghi_en": [
-  "Window title bar now matches the program's red",
-  "Asks before closing the program",
-  "Clear all sets the selection to 0, photos stay on screen",
-  "Click an empty spot to deselect photos",
-  "Folder tree highlights in red on hover"
+  "Frames 30, 31, 32 for thick cards: shared back, blank back, several backs. Old frame 31 and up move by 2",
+  "Hover over a photo to choose it as the back",
+  "Hold Shift and click the first and last photo to select a range",
+  "Right-click a folder to open it or move it to ĐÃ IN + date"
  ]
 }
