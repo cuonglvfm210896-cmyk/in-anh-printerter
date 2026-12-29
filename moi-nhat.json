@@ -1,18 +1,18 @@
 {
- "ver": "3.7",
- "file": "InAnhPrinterter-3.7.exe",
- "size": 5848064,
- "sha256": "9f7f1c135b7ccf84b5f29e192450876f5c1fb0f7b849e0d63e8d0b12eb9043b7",
+ "ver": "3.8",
+ "file": "InAnhPrinterter-3.8.exe",
+ "size": 5859840,
+ "sha256": "d6bbbe0c98786561180c61f0642d4c795e78a0a331450071935873ce15e97925",
  "ghi": [
-  "Khung 30, 31, 32 cho card dày: chung mặt sau, sau trắng, nhiều mặt sau. Khung 31 cũ trở đi lùi 2 số",
-  "Rê chuột vào ảnh để chọn mặt sau",
-  "Giữ Shift bấm ảnh đầu rồi ảnh cuối để chọn cả dãy",
-  "Chuột phải vào thư mục: mở trong Windows, chuyển vào ĐÃ IN + ngày"
+  "Đường cắt chỉ in sát hình, bỏ phần thừa và ô trống nên in nhanh hơn",
+  "Card dày: báo khi nhóm không chẵn 5 hoặc đơn không chẵn 10",
+  "Bấm chỗ trống chỉ bỏ chọn, số bản giữ nguyên",
+  "Kéo cạnh cây thư mục để rộng ra, hẹp vô"
  ],
  "ghi_en": [
-  "Frames 30, 31, 32 for thick cards: shared back, blank back, several backs. Old frame 31 and up move by 2",
-  "Hover over a photo to choose it as the back",
-  "Hold Shift and click the first and last photo to select a range",
-  "Right-click a folder to open it or move it to ĐÃ IN + date"
+  "Cut lines print only along the shapes, not across empty areas, so sheets print faster",
+  "Thick cards: warns when a group is not a multiple of 5 or an order not a multiple of 10",
+  "Clicking an empty spot only deselects, copies are kept",
+  "Drag the edge of the folder tree to resize it"
  ]
 }
