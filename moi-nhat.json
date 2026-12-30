@@ -1,12 +1,14 @@
 {
- "ver": "4.5",
- "file": "InAnhPrinterter-4.5.exe",
- "size": 5081600,
- "sha256": "de0bc2e51007bad1d5ebbcc98004026e756a47b861d93431cee09cc6313c772f",
+ "ver": "4.6",
+ "file": "InAnhPrinterter-4.6.exe",
+ "size": 3042816,
+ "sha256": "761ed5125d74a0d5f9f579d601196aea3d763757cd5571b2e8154f5f17632ed9",
  "ghi": [
-  "Khung 45 Huy hiệu 44: hình về lại 48,7 mm, vòng xám thu còn 54 mm để nằm gọn trong cục cắt"
+  "Nhẹ và mượt hơn khi mở nhiều hình chất lượng cao: màn hình dùng bản nhẹ, khi in vẫn lấy ảnh gốc nên độ nét không đổi",
+  "Đang mở ảnh hay tạo bản in thì phần mềm không còn bị đứng"
  ],
  "ghi_en": [
-  "Frame 45 Huy hiệu 44: photo back to 48.7 mm, grey ring reduced to 54 mm so it fits inside the cutter"
+  "Lighter and smoother with many high-quality photos: the screen uses light copies, printing still uses the originals so sharpness is unchanged",
+  "The program no longer freezes while opening photos or preparing prints"
  ]
 }
