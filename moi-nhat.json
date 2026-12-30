@@ -1,20 +1,24 @@
 {
- "ver": "4.0",
- "file": "InAnhPrinterter-4.0.exe",
- "size": 5892096,
- "sha256": "629c01ced3767f8aed7ec78471238377a2fbbc702ac8b6f28934102ff7e94149",
+ "ver": "4.1",
+ "file": "InAnhPrinterter-4.1.exe",
+ "size": 5927424,
+ "sha256": "fd7c05876bd4ceb3f49226c858acad2646eb33433fcdfd2ef6fb841402264b3b",
  "ghi": [
-  "Gõ số tờ để nhảy thẳng tới tờ cần kiểm tra, ở trang Dàn ảnh, In và Xem trước",
-  "Nút Hướng dẫn cạnh logo: từng bước làm, bấm Chỉ chỗ để soi đúng nút trên màn hình",
-  "Nút Reset: đưa giao diện về như mới mở, khung và cài đặt máy in giữ nguyên",
-  "Đoạn mở đầu 3 giây, bấm chuột để bỏ qua",
-  "Sau khi cập nhật, phần mềm hiện một lần những gì đã thay đổi"
+  "Xếp ảnh Thủ công ở trang Dàn ảnh: tự kéo thả ảnh vào ô nào cũng được, mỗi tờ một mặt sau riêng",
+  "Phóng ảnh bằng thanh kéo hoặc gõ số phần trăm, thu nhỏ hơn hình gốc cũng được",
+  "Bấm đúp vào ảnh trên tờ để xem lớn, thấy ngay phần nào sẽ bị cắt mất chữ",
+  "Card dày: ô mặt trước to thêm 3 mm, cắt không lộ trắng",
+  "Mỗi tờ in có một dòng nhỏ ngoài hình: thư mục đơn, tên file, số tờ, tên khung",
+  "Khung 32: hỏi mặt sau riêng cho từng tờ, không còn dùng một mặt sau cho tất cả",
+  "F5 là làm mới thư mục, ảnh đã chọn giữ nguyên"
  ],
  "ghi_en": [
-  "Type a sheet number to jump straight to it, on Layout, Print and Preview",
-  "Guide button next to the logo: step by step, with Show me to point at the right button",
-  "Reset button: returns the program to how it opened, frames and printer settings are kept",
-  "3-second opening animation, click to skip",
-  "After an update, the program shows once what has changed"
+  "Manual placement on Layout: drag photos into any cell, each sheet can have its own back",
+  "Zoom with a slider or type the percentage, and shrink below the original size",
+  "Double-click a photo on the sheet to see it large, with the part that will be cut off",
+  "Thick cards: front cells are 3 mm larger so no white shows after cutting",
+  "Every sheet prints a small line outside the photos: order folder, file name, sheet number, frame",
+  "Frame 32: asks for a back for each sheet instead of using one for all",
+  "F5 refreshes the folder and keeps the selected photos"
  ]
 }
