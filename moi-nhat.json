@@ -1,24 +1,12 @@
 {
- "ver": "4.1",
- "file": "InAnhPrinterter-4.1.exe",
- "size": 5927424,
- "sha256": "fd7c05876bd4ceb3f49226c858acad2646eb33433fcdfd2ef6fb841402264b3b",
+ "ver": "4.2",
+ "file": "InAnhPrinterter-4.2.exe",
+ "size": 5929984,
+ "sha256": "a459a5eee1e020f0a262af6177ec37481638949106d09b77d876f709ccb85a6a",
  "ghi": [
-  "Xếp ảnh Thủ công ở trang Dàn ảnh: tự kéo thả ảnh vào ô nào cũng được, mỗi tờ một mặt sau riêng",
-  "Phóng ảnh bằng thanh kéo hoặc gõ số phần trăm, thu nhỏ hơn hình gốc cũng được",
-  "Bấm đúp vào ảnh trên tờ để xem lớn, thấy ngay phần nào sẽ bị cắt mất chữ",
-  "Card dày: ô mặt trước to thêm 3 mm, cắt không lộ trắng",
-  "Mỗi tờ in có một dòng nhỏ ngoài hình: thư mục đơn, tên file, số tờ, tên khung",
-  "Khung 32: hỏi mặt sau riêng cho từng tờ, không còn dùng một mặt sau cho tất cả",
-  "F5 là làm mới thư mục, ảnh đã chọn giữ nguyên"
+  "Thêm khung 32B Card dày tự do: 10 ô, mỗi ô một ảnh tùy ý, ảnh hai bên quay đầu vào giữa"
  ],
  "ghi_en": [
-  "Manual placement on Layout: drag photos into any cell, each sheet can have its own back",
-  "Zoom with a slider or type the percentage, and shrink below the original size",
-  "Double-click a photo on the sheet to see it large, with the part that will be cut off",
-  "Thick cards: front cells are 3 mm larger so no white shows after cutting",
-  "Every sheet prints a small line outside the photos: order folder, file name, sheet number, frame",
-  "Frame 32: asks for a back for each sheet instead of using one for all",
-  "F5 refreshes the folder and keeps the selected photos"
+  "New frame 32B Card dày tự do: 10 cells, any photo in each, heads turned to the centre"
  ]
 }
