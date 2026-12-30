@@ -1,12 +1,12 @@
 {
- "ver": "4.4",
- "file": "InAnhPrinterter-4.4.exe",
- "size": 5101568,
- "sha256": "48ea441cc0e8b2cce38959d9054a2cb5bb81fcbd92e44e8f814806a85a3bc996",
+ "ver": "4.5",
+ "file": "InAnhPrinterter-4.5.exe",
+ "size": 5081600,
+ "sha256": "de0bc2e51007bad1d5ebbcc98004026e756a47b861d93431cee09cc6313c772f",
  "ghi": [
-  "Khung 45 Huy hiệu 44: hình 5,2 cm, viền xám rộng 2,5 mm. Cắt bằng cục 5,5 cm thì còn 1,5 mm viền xám quanh hình"
+  "Khung 45 Huy hiệu 44: hình về lại 48,7 mm, vòng xám thu còn 54 mm để nằm gọn trong cục cắt"
  ],
  "ghi_en": [
-  "Frame 45 Huy hiệu 44: 5.2 cm photo with a 2.5 mm grey border. After the 5.5 cm cutter, 1.5 mm of grey stays around the photo"
+  "Frame 45 Huy hiệu 44: photo back to 48.7 mm, grey ring reduced to 54 mm so it fits inside the cutter"
  ]
 }
