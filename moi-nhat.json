@@ -1,12 +1,12 @@
 {
- "ver": "4.3",
- "file": "InAnhPrinterter-4.3.exe",
- "size": 5465600,
- "sha256": "96fd85ecbb8ba6cd6fc57321d986bd50aa7b6d772f8da194b18e209bfdb496f0",
+ "ver": "4.4",
+ "file": "InAnhPrinterter-4.4.exe",
+ "size": 5101568,
+ "sha256": "48ea441cc0e8b2cce38959d9054a2cb5bb81fcbd92e44e8f814806a85a3bc996",
  "ghi": [
-  "Khung 45 Huy hiệu 44: vòng ngoài còn 5,5 cm bằng cục cắt tay, đổi sang màu xám cho dễ canh. Ô hình giữ nguyên"
+  "Khung 45 Huy hiệu 44: hình 5,2 cm, viền xám rộng 2,5 mm. Cắt bằng cục 5,5 cm thì còn 1,5 mm viền xám quanh hình"
  ],
  "ghi_en": [
-  "Frame 45 Huy hiệu 44: outer ring is now 5.5 cm to match the hand cutter, and grey so it is easier to line up. Photo cells are unchanged"
+  "Frame 45 Huy hiệu 44: 5.2 cm photo with a 2.5 mm grey border. After the 5.5 cm cutter, 1.5 mm of grey stays around the photo"
  ]
 }
