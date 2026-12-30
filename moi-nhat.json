@@ -1,12 +1,12 @@
 {
- "ver": "4.2",
- "file": "InAnhPrinterter-4.2.exe",
- "size": 5929984,
- "sha256": "a459a5eee1e020f0a262af6177ec37481638949106d09b77d876f709ccb85a6a",
+ "ver": "4.3",
+ "file": "InAnhPrinterter-4.3.exe",
+ "size": 5465600,
+ "sha256": "96fd85ecbb8ba6cd6fc57321d986bd50aa7b6d772f8da194b18e209bfdb496f0",
  "ghi": [
-  "Thêm khung 32B Card dày tự do: 10 ô, mỗi ô một ảnh tùy ý, ảnh hai bên quay đầu vào giữa"
+  "Khung 45 Huy hiệu 44: vòng ngoài còn 5,5 cm bằng cục cắt tay, đổi sang màu xám cho dễ canh. Ô hình giữ nguyên"
  ],
  "ghi_en": [
-  "New frame 32B Card dày tự do: 10 cells, any photo in each, heads turned to the centre"
+  "Frame 45 Huy hiệu 44: outer ring is now 5.5 cm to match the hand cutter, and grey so it is easier to line up. Photo cells are unchanged"
  ]
 }
