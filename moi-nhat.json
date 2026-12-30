@@ -1,14 +1,14 @@
 {
- "ver": "4.6",
- "file": "InAnhPrinterter-4.6.exe",
- "size": 3042816,
- "sha256": "761ed5125d74a0d5f9f579d601196aea3d763757cd5571b2e8154f5f17632ed9",
+ "ver": "4.7",
+ "file": "InAnhPrinterter-4.7.exe",
+ "size": 3048448,
+ "sha256": "eb95801eca7c51e86aa537d95441ab2ab880d9c6332c2009e59a7056aa4df47a",
  "ghi": [
-  "Nhẹ và mượt hơn khi mở nhiều hình chất lượng cao: màn hình dùng bản nhẹ, khi in vẫn lấy ảnh gốc nên độ nét không đổi",
-  "Đang mở ảnh hay tạo bản in thì phần mềm không còn bị đứng"
+  "Đường cắt trên mọi frame đổi từ vàng sang đen, độ dày giữ nguyên",
+  "Sửa hàng loạt frame: chọn được màu và độ dày đường cắt, cho từng đường hoặc cả khung"
  ],
  "ghi_en": [
-  "Lighter and smoother with many high-quality photos: the screen uses light copies, printing still uses the originals so sharpness is unchanged",
-  "The program no longer freezes while opening photos or preparing prints"
+  "Cut lines on every frame are now black instead of yellow, same width",
+  "Edit frames: choose the colour and width of cut lines, one by one or for the whole frame"
  ]
 }
