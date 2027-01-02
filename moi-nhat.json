@@ -1,14 +1,14 @@
 {
- "ver": "4.7",
- "file": "InAnhPrinterter-4.7.exe",
+ "ver": "4.8",
+ "file": "InAnhPrinterter-4.8.exe",
  "size": 3048448,
- "sha256": "eb95801eca7c51e86aa537d95441ab2ab880d9c6332c2009e59a7056aa4df47a",
+ "sha256": "a22e38f1b633d5c2df431d596c6a0cd94b00cbbfb8ac5f179585bd6305225858",
  "ghi": [
-  "Đường cắt trên mọi frame đổi từ vàng sang đen, độ dày giữ nguyên",
-  "Sửa hàng loạt frame: chọn được màu và độ dày đường cắt, cho từng đường hoặc cả khung"
+  "Bấm Gửi in thì hiện bảng kiểm tra: máy in, khổ giấy, loại giấy, viền, số tờ. Đúng mới in",
+  "Trang Dàn ảnh và Sửa hàng loạt frame gọn hơn: nút ít dùng nằm trong Thêm nút"
  ],
  "ghi_en": [
-  "Cut lines on every frame are now black instead of yellow, same width",
-  "Edit frames: choose the colour and width of cut lines, one by one or for the whole frame"
+  "Print now shows a summary first: printer, paper size and type, border, sheets",
+  "Layout and Edit frames are simpler: rarely used buttons are under More buttons"
  ]
 }
